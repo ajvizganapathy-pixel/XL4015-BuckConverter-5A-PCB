@@ -1,0 +1,8 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "3296W-1-103RLF trimmer")(type "KiCad")(uri "C:/Users/ANJAN GANAPATHY K/Documents/project kicad/XL 4015/footprint/3296W-1-103RLF trimmer")(options "")(descr ""))
+  (lib (name "ATCA-08-251M-V indector")(type "KiCad")(uri "C:/Users/ANJAN GANAPATHY K/Documents/project kicad/XL 4015/footprint/ATCA-08-251M-V indector")(options "")(descr ""))
+  (lib (name "SS34")(type "KiCad")(uri "C:/Users/ANJAN GANAPATHY K/Documents/project kicad/XL 4015/footprint/SS34")(options "")(descr ""))
+  (lib (name "HCTI-47-10.7 coil")(type "KiCad")(uri "C:/Users/ANJAN GANAPATHY K/Documents/project kicad/XL 4015/footprint/HCTI-47-10.7 coil")(options "")(descr ""))
+  (lib (name "LM317AMDT_NOPB")(type "KiCad")(uri "C:/Users/ANJAN GANAPATHY K/Documents/project kicad/XL 4015/footprint/LM317AMDT_NOPB")(options "")(descr ""))
+)

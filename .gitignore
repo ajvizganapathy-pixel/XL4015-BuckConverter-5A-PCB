@@ -1,0 +1,38 @@
+# Temp and cache files
+*.tmp
+*.cache
+*.bak
+*.log
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+build/
+
+# KiCad auto-generated
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+
+# Archives (keep source, ignore duplicates)
+*.zip
+*.7z
+*.tar.gz
+
+# DO NOT IGNORE:
+# *.kicad_pro, *.kicad_sch, *.kicad_pcb — always track
+# Buck-Converter-Module-Gerber-File/ — always track
+# docs/ — always track
+# images/ — always track
